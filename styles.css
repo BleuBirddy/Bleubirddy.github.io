@@ -1,5 +1,5 @@
 /*
-	Shared styles for the site's own pages (home, tools, about, 404).
+	Shared styles for the site's own pages (home, tools, apps, about, 404).
 	The tools under tools/ each carry their own styles so they keep working
 	when copied elsewhere; they use the same colors as the ones named here.
 */
@@ -156,6 +156,8 @@ p {
 .app {
 	padding: 4px 0 20px;
 	border-bottom: 1px solid var(--line);
+	/* The header stays put when a link jumps to an app, so leave a little room above it. */
+	scroll-margin-top: 12px;
 }
 
 .app:last-of-type {
@@ -175,11 +177,6 @@ p {
 	margin-bottom: 6px;
 }
 
-/* The header stays put when a link jumps to an app, so leave a little room above it. */
-.app {
-	scroll-margin-top: 12px;
-}
-
 /* Small label after a name, such as "iPhone" or "in beta". */
 .tag {
 	margin-left: 6px;
@@ -190,7 +187,6 @@ p {
 
 /* Logo and credit line side by side, centered as a pair. */
 footer {
-	margin: 0;
 	padding: 14px 16px;
 	color: var(--brand);
 	background-color: var(--bar);
